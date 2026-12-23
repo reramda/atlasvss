@@ -66704,7 +66704,7 @@ more accurate dodging]],
 						multiplierSlider.SetVisible(n)
 						Movement.Refresh()
 					end
-				end, "vars", "walkdynamic"
+				end, "vars", "walkdynamic")
 				  Movement.AddSwitch("Anti-Glide", function(n)
     end, "vars", "antiglide")
 
