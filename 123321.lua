@@ -66662,9 +66662,9 @@ more accurate dodging]],
 				end
 
 				Movement.AddSwitch("Enable Walk Speed", function(enabled)
-					if not enabled then
-						threads:Cancel("'
-						")
+					        if not enabled then
+            threads:Cancel("walkspeed")
+
 					else
 						threads:Add("walkspeed", function()
 							while task.wait(0.1) do
